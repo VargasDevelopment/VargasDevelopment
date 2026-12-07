@@ -5,7 +5,7 @@ I write at [blog.josephvargas.dev](https://blog.josephvargas.dev), mostly about 
 
 **Current Focus:**
 - 🦎 **[Newt](https://github.com/VargasDevelopment/newt):** strange software for dedicated readers. Offline-first reading firmware for the Xteink X3, in early alpha.
-  - **Install:** [readnewt.com/install](https://readnewt.com/install/)
+  - **Install:** [readnewt.com/install](https://readnewt.com/choose/)
 
 **Projects:**
 - 🧭 **[Scarcity Shift](https://github.com/VargasDevelopment/scarcity-shift):** an agent skill for Claude Code and Codex that judges an idea by what stays scarce when AI makes production cheap. Install with `npx skills@latest add VargasDevelopment/scarcity-shift`.
